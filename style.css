@@ -110,10 +110,28 @@ footer {
     box-shadow: 1px 4px 8px gray;
 }
 
-.reading-books {
+.books {
     max-height: 350px;
     margin: 20px 20px 20px 20px;
     box-shadow: 1px 4px 8px gray;
+}
+
+.video-row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.video {
+  width: auto;
+  max-width: 100%;
+  max-height: 400px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 10px 20px 20px 20px;
+  box-shadow: 1px 4px 8px gray;
 }
 
 .writing-links {
